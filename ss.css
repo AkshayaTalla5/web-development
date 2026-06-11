@@ -1,0 +1,14 @@
+div {
+    border :solid;
+    border-radius: 20px;
+    border-color:blue;
+    text-align: center;
+    height: 150px;
+    background-color: gray;
+}
+div button{
+    border:solid;
+    border-radius: 20px;
+    text-align:center;
+    font-size: 10px;
+}

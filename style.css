@@ -1,0 +1,23 @@
+.akhi{
+    text-align: left;
+    border-color: blue;
+    border: solid;
+    margin: 5px;
+    padding: 10px;
+}
+button{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    display: none;
+    display: block;
+    margin: auto;
+}
+.my-img{
+    width:200px;
+}
